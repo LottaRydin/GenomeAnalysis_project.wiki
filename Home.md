@@ -1,4 +1,4 @@
-## Project plan
+## Project plan (Not done!)
 ● What is the aim of your project? What question(s) do you want to answer with your
 research?
 
