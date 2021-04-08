@@ -16,7 +16,11 @@ can you identify any analyses that will require longer times?
 
 3. A structural and functional annotation will be performed. Prokka will be used, and it will take about 5 minutes.
 
-4. A synteny comparison with a closely related genome wil be performed.
+4. A synteny comparison with a closely related genome wil be performed. I am not sure what method to use for this.
+
+5. The reads are already trimmed. However, preprocessing will be done once for training. Trimmomatic will be used, and this will ttake approximately 50 min.
+
+6. 
 
 
 ● What is the time frame for your project? Can you define some time checkpoints for
