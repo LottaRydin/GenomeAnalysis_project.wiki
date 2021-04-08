@@ -20,15 +20,7 @@ can you identify any analyses that will require longer times?
 
 5. The reads are already trimmed. However, preprocessing will be done once for training. Trimmomatic will be used, and this will ttake approximately 50 min.
 
-6. 
+6. The RNA-Seq reads will be aligned against the assembled genome. BWA will be used for this.
 
+7. A differential analysis between the rich-medium and the heat-inactivated serum conditions will be performed. Htseq will be used, and it will take about 2-7 h.
 
-● What is the time frame for your project? Can you define some time checkpoints for
-when you should have finished certain analyses? When do you need to have finished
-running all the softwares so you can start to analyze the data?
-
-● What types of data will you be handling? How much space do you need in order to
-store the data? (You might not know that in advance, but pay attention to this as you
-work and manage your available space!)
-
-● How will you organize your data? (see “Project Organization”)
