@@ -1,4 +1,4 @@
-## Project plan (Not done!)
+## Project plan 
 
 **Aim of the project**
 
