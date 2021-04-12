@@ -4,6 +4,7 @@
 
 The aim of the project is to identify what genes enables the bacteria _Enterococcus faecium_ to grow in human serum and to survive antibiotica.
 
+
 **Analysis**
 
 What type of analyses will you perform in order to answer these questions? And in
@@ -24,17 +25,20 @@ can you identify any analyses that will require longer times?
 
 7. A differential analysis between the rich-medium and the heat-inactivated serum conditions will be performed. Htseq will be used, and it will take about 2-7 h.
 
+
 **Time frame**
 
 The first checkpoint is 15/4 and includes genome assembly and genom annotation. This means that step 1-3 will be done by 15/4. THe next checkpoint is 28/4 and includes comparative genomics. This means that step 4 should be done by this checkpoint. The next checkpoint is 4/5. This chekpoint includes RNA-mapping. This means that step 5-6 will be done by 4/5.
+
 
 **Data types**
 
 In this project I will handle data from both genome sequencing and RNA-seq reads. Illumina, PacBio and Nanopore ave been used to generate these sequences. I will not store the raw data in my directory. Instead i will make a soft link to the raw data in my directory. The files generated from the analysis will be stored on my directory.
 
+
 **Data organization**
 
-The project will have 3 folders: raw_data, code, and analyses. The raw_code folder will contain all raw data through a soft link. The code older will contain all code used in this project. All 
+The project will have 3 folders: raw_data, code, and analyses. The raw_code folder will contain all raw data through a soft link. The code folder will contain all code used in this project. Apart from the bash scripts, a README file will be added. This file will contain all commandos that are done that are not included in the scripts. The analyses folder will contain one folder for ach analysis done. They will be numbered in the order the were done. The corresponding script to each analysis in the code folder will be numbered accordingly.
 
 
 
