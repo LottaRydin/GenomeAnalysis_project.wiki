@@ -4,3 +4,4 @@
 |---|---|                                                                                                                                                                                                                      
 |6/4|Started with the project plan and mostly tried understanding the project.|
 |9/4| I did the genome assembly and started writing scrpits for the fastcq analysis.|
+|14/4|Today, I finished step 2-4|
