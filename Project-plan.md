@@ -30,6 +30,22 @@ can you identify any analyses that will require longer times?
 
 The first checkpoint is 15/4 and includes genome assembly and genom annotation. This means that step 1-3 will be done by 15/4. THe next checkpoint is 28/4 and includes comparative genomics. This means that step 4 should be done by this checkpoint. The next checkpoint is 4/5. This chekpoint includes RNA-mapping. This means that step 5-6 will be done by 4/5.
 
+|Lab|What to do|
+|---|---|
+|16/4|Project plan|
+|9/4|Gene assembly, step 1|
+|14/4|Assembly evaluation, annotation and synteny search. Step 2-4|
+|15/4|Checkpoint 1. Meeting with Linnea|
+|20/4||
+|23/4||
+|28/4|Checkpoint 2|
+|29/4||
+|3/5||
+|4/5|Checkpoint 3|
+|11/5||
+|17/5||
+|19/5||
+
 
 **Data types**
 
