@@ -11,19 +11,23 @@ What type of analyses will you perform in order to answer these questions? And i
 which order? Which softwares will you use? Are there any time bottlenecks? If so,
 can you identify any analyses that will require longer times?
 
-1. A genome assymbly of the PacBio reads will be performed. The assmbly will be done using Canu. The assemblu will take approxemately 4.5 hours.
+1. The Reads will be evaluated with FastQC.
 
-2. The assembly will be evaluated using QUAST. This will take about 15 minutes.
+2. A genome assymbly of the PacBio reads will be performed. The assmbly will be done using Canu. The assemblu will take approxemately 4.5 hours.
 
-3. A structural and functional annotation will be performed. Prokka will be used, and it will take about 5 minutes.
+3. The assembly will be evaluated using QUAST. This will take about 15 minutes.
 
-4. A synteny comparison with a closely related genome wil be performed. I am not sure what method to use for this.
+4. A structural and functional annotation will be performed. Prokka will be used, and it will take about 5 minutes.
 
-5. The reads are already trimmed. However, preprocessing will be done once for training. Trimmomatic will be used, and this will ttake approximately 50 min.
+5. A synteny comparison with a closely related genome wil be performed. I am not sure what method to use for this.
 
-6. The RNA-Seq reads will be aligned against the assembled genome. BWA will be used for this.
+6. The reads are already trimmed. However, preprocessing will be done once for training. Trimmomatic will be used, and this will ttake approximately 50 min. The trimmed reads will be evaluated with FastQC again for comparison.
 
-7. A differential analysis between the rich-medium and the heat-inactivated serum conditions will be performed. Htseq will be used, and it will take about 2-7 h.
+7. The RNA-Seq reads will be aligned against the assembled genome. BWA will be used for this.
+
+8. A differential analysis between the rich-medium and the heat-inactivated serum conditions will be performed. Htseq will be used, and it will take about 2-7 h. Then, DESeq2 will be used for finding relevant genes.
+
+
 
 
 **Time frame**
@@ -33,15 +37,15 @@ The first checkpoint is 15/4 and includes genome assembly and genom annotation. 
 |Lab|What to do|
 |---|---|
 |16/4|Project plan|
-|9/4|Gene assembly, step 1|
-|14/4|Assembly evaluation, annotation and synteny search. Step 2-4|
+|9/4|Gene assembly, step 2|
+|14/4|Assembly evaluation, annotation and synteny search. Step 3-4|
 |15/4|Checkpoint 1. Meeting with Linnea|
-|20/4|Start with step 5|
+|20/4|Start with step 6|
 |23/4||
-|28/4|Checkpoint 2. Step 4 should be done.|
+|28/4|Checkpoint 2. Step 5 should be done.|
 |29/4||
 |3/5||
-|4/5|Checkpoint 3. step 6 should be done|
+|4/5|Checkpoint 3. step 7 should be done|
 |11/5||
 |17/5||
 |19/5||
