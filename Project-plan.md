@@ -60,6 +60,14 @@ In this project I will handle data from both genome sequencing and RNA-seq reads
 
 The project will have 3 folders: raw_data, code, and analyses. The raw_code folder will contain all raw data through a soft link. The code folder will contain all code used in this project. Apart from the bash scripts, a README file will be added. This file will contain all commandos that are done that are not included in the scripts. The analyses folder will contain one folder for ach analysis done. They will be numbered in the order the were done. The corresponding script to each analysis in the code folder will be numbered accordingly.
 
+**Hypothesis**
+
+Similair results as the article:
+
+- This analysis revealed that 27.8% of geneson the E. faecium E745 genome were differentially expressed in these two conditions.
+- A gene cluster with a role in purine biosynthesis was among the most upregulated genes in E. faecium E745 upon growth in serum
+- Genes involved in de novo nucleotide biosynthesis (including pyrK_2, pyrF, purD, purH)
+- a gene encoding a phosphotransferase system subunit (manY_2)
 
 
 
