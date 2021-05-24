@@ -1,3 +1,1 @@
-Welcome! 
-
-Check out the project plan :)
+The pages in this repository is meant to be read in numerical order. The project plan contain a overview of all the steps an a hypothesis for the project.
